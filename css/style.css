@@ -1,0 +1,252 @@
+/* Remove margens/paddings padrão e melhora cálculo de tamanho */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Comic Relief;
+    /* Fundo com degradê */
+    background: linear-gradient(205deg, white, rgb(194, 220, 243));
+}
+
+header {
+    background: #4b6a95;
+    padding: 20px;
+    color: white;
+    display: flex; /* Alinha elementos lado a lado */
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+header img {
+    width: 180px;
+}
+
+.titulo {
+    font-family: Playfair Display;
+    font-weight: 200;
+    font-size: 50px;
+}
+
+.subtitulo {
+    font-family: Dancing Script;
+    font-weight: 100;
+    font-size: 30px;
+    color: #e1a733;
+    text-align: center;
+}
+
+.sesisenai {
+    width: 200px;
+    height: 30px;
+}
+
+/* Container centralizado da página */
+.container {
+    width: 80%;
+    margin: 30px auto;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    color: #4b6a95;
+    font-size: 20px;
+    font-weight: 200;
+    text-align: center;
+}
+
+/* Seção destacada */
+.sobre {
+    background: #4b6a95;
+    color: white;
+}
+
+/* Efeito ao passar o mouse */
+.sobre:hover {
+    background-color: #e1a733;
+    box-shadow: 0 0 10px #eeb939;
+    transition: 0.7s;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #4b6a95;
+    margin-bottom: 10px;
+}
+
+/* Efeito hover nos inputs */
+input:hover {
+    border-color: #e1a733;
+    box-shadow: 0 0 8px #eeb939;
+    transition: 0.7s;
+}
+
+/* Alinha labels ao início */
+label {
+    display: flex;
+    align-items: flex-start;
+}
+
+button {
+    background: #395377;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 50px;
+    width: 30%;
+    cursor: pointer;
+}
+
+/* Efeito hover no botão */
+button:hover {
+    background-color: #e1a733;
+    box-shadow: 0 0 8px #eeb939;
+    transition: 0.7s;
+}
+
+/* Área de resultado (inicialmente escondida) */
+#resultado {
+    display: none;
+    margin-top: 20px;
+    background: #fff8e7;
+    padding: 15px;
+    border-left: 5px solid #e1a733;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #916d26;
+}
+
+table {
+    width: 100%;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+th,
+td {
+    border: 1px solid #4b6a95;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #4b6a95;
+    color: white;
+}
+
+/* Efeito hover na tabela */
+table:hover {
+    border-color: #e1a733;
+    box-shadow: 0 0 10px #eeb939;
+    transition: 0.7s;
+}
+
+footer {
+    background: #4b6a95;
+    color: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+footer img {
+    width: 70px;
+}
+
+/* Efeito de brilho no texto do rodapé */
+footer p:hover {
+    text-shadow: 0 0 8px #eeb939;
+}
+
+.footer_trabalho {
+    font-weight: bolder;
+    font-family: Dancing Script;
+    font-size: large;
+    color: #e1a733;
+}
+
+/* Legenda do gráfico */
+#legenda {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+#legenda p {
+    display: flex;
+    align-items: center;
+    margin: 5px 0;
+}
+
+/* quadradinhos de cor da legenda */
+.cor {
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    margin-right: 10px;
+    border-radius: 3px;
+}
+
+/* cores do gráfico */
+.inss {
+    background: #ae0001;
+}
+
+.imposto {
+    background: #2a623d;
+}
+
+.pensao {
+    background: #222f5b;
+}
+
+.liquido {
+    background: #eeb939;
+}
+
+/* centraliza o botão */
+.divp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Layout em duas colunas */
+.layout {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+/* Lado esquerdo (calculadora) */
+.esquerda {
+    width: 40%;
+}
+
+/* Lado direito (tabelas) */
+.direita {
+    width: 60%;
+}
+
+/* Responsivo (celular) */
+@media (max-width: 768px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    .esquerda,
+    .direita {
+        width: 100%;
+    }
+}

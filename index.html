@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ravenclaw Calculator</title>
+
+    <!-- Arquivo de estilos -->
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- Otimização de carregamento de fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Importação de fontes do Google -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Cherry+Cream+Soda&family=Comic+Relief&family=Dancing+Script&family=Lobster&family=Luckiest+Guy&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Wendy+One&display=swap"
+        rel="stylesheet">
+
+    <!-- Script JavaScript externo -->
+    <script src="js/script.js"></script>
+</head>
+
+<body>
+
+    <!-- Cabeçalho com logos e título -->
+    <header>
+        <img src="./img/sesisenai.png" class="sesisenai">
+        <img src="./img/logo.png">
+        <div>
+            <h1 class="titulo">Ravenclaw Calculator</h1>
+            <p class="subtitulo">Calculadora de Imposto de Renda 2026</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+    <!-- Seção explicativa -->
+    <section class="sobre">
+        <h2>Sobre o IR 2026</h2>
+        <br>
+        <p>
+            A <strong>Lei nº 15.270/2025</strong> estabelece, a partir de janeiro de 2026, uma nova estrutura de
+            isenção e cálculo do Imposto de Renda Pessoa Física (IRPF), isentando quem ganha até
+            <strong>R$ 5.000</strong> mensais.
+        </p>
+        <p>
+            ↪ Ela altera a Lei nº 9.250/1995, instituindo faixas de redução adicionais, mantendo
+            as deduções legais e aplicando a tributação progressiva.
+        </p>
+    </section>
+
+    <!-- NOVO LAYOUT -->
+    <div class="layout">
+
+        <!-- ESQUERDA -->
+        <div class="esquerda">
+            <section>
+                <h2>Calcule seu imposto</h2>
+                <br>
+
+                <label>Salário Bruto:</label>
+                <input type="number" id="salario" placeholder="Digite aqui o Salário Bruto (R$)">
+
+                <label>Dependentes:</label>
+                <input type="number" id="dependentes" placeholder="Digite aqui o número de Dependentes">
+
+                <label>Pensão Alimentícia:</label>
+                <input type="number" id="pensao" placeholder="Digite aqui a Pensão Alimentícia(R$)">
+
+                <div class="divp">
+                    <button onclick="calcular()">Calcular</button>
+                </div>
+
+                <div id="resultado"></div>
+            </section>
+        </div>
+
+        <!-- DIREITA -->
+        <div class="direita">
+            <section>
+
+                <h2>Tabela Mensal do Imposto de Renda 2025</h2>
+                <br>
+                <table>
+                    <tr>
+                        <th>Faixa</th>
+                        <th>Alíquota</th>
+                        <th>Dedução</th>
+                    </tr>
+                    <tr>
+                        <td>Até 2.428,80</td>
+                        <td>Isento</td>
+                        <td>0</td>
+                    </tr>
+                    <tr>
+                        <td>Até 2.826,65</td>
+                        <td>7,5%</td>
+                        <td>182,16</td>
+                    </tr>
+                    <tr>
+                        <td>Até 3.751,05</td>
+                        <td>15%</td>
+                        <td>394,16</td>
+                    </tr>
+                    <tr>
+                        <td>Até 4.664,68</td>
+                        <td>22,5%</td>
+                        <td>675,49</td>
+                    </tr>
+                    <tr>
+                        <td>Acima</td>
+                        <td>27,5%</td>
+                        <td>908,73</td>
+                    </tr>
+                </table>
+                <br>
+                <p>↪ Desconto simplificado mensal: até R$ 607,20</p>
+                <p>↪ Dependentes: R$ 189,59 por mês</p>
+                <br>
+                <p>Até R$5.000 ⭢ redução de R$ 312,89 até zerar</p>
+                <p>De 5.001 até 7.350 ⭢ Fórmula de Redução</p>
+                <p>Acima de 7351 ⭢ Cálculo normal do IR</p>
+
+                <br><br>
+
+                <h2>Tabela do INSS 2025</h2>
+                <br>
+                <table>
+                    <tr>
+                        <th>Salário de Contribuição (R$)</th>
+                        <th>Alíquota</th>
+                    </tr>
+                    <tr>
+                        <td>Até R$ 1.621,00</td>
+                        <td>7,5%</td>
+                    </tr>
+                    <tr>
+                        <td>De R$ 1.621,01 a R$ 2.902,84</td>
+                        <td>9%</td>
+                    </tr>
+                    <tr>
+                        <td>De R$ 2.902,85 a R$ 4.354,27</td>
+                        <td>12%</td>
+                    </tr>
+                    <tr>
+                        <td>De R$ 4.354,28 até R$ 8.475,55</td>
+                        <td>14%</td>
+                    </tr>
+                </table>
+
+            </section>
+        </div>
+
+    </div>
+
+</main>
+    <!-- Rodapé com créditos -->
+    <footer>
+        <img src="./img/logo.png">
+        <p class="footer_trabalho">Trabalho de Matemática</p>
+        <p>↪ Desenvolvido por Julia, Beatriz Cardoso, Emanuele e Clara</p>
+        <p>↪ Professores: Anderson e Valter</p>
+    </footer>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
